@@ -16,6 +16,7 @@ from hybrid_agent_framework.planner import (
 
 def test_fake_planner_returns_fixture_plans() -> None:
     planner = FakePlanner(DEFAULT_FAKE_PLANS_PATH)
+    assert planner.name == "fake"
 
     assert planner.plan("A baker makes 12 loaves and sells 5. How many are left?") == "12 - 5"
     # Wrong operator
@@ -57,6 +58,7 @@ def test_ollama_planner_success_and_call_options(monkeypatch: pytest.MonkeyPatch
     mock_client.chat.return_value = {"message": {"content": '{"expression": "12 - 5"}'}}
 
     planner = OllamaPlanner(client=mock_client)
+    assert planner.name == "ollama:qwen3:8b"
     result = planner.plan("12 minus 5")
 
     assert result == "12 - 5"

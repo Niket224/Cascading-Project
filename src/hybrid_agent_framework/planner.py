@@ -27,6 +27,8 @@ class PlanOutput(BaseModel):
 
 
 class Planner(Protocol):
+    name: str
+
     def plan(self, request: str) -> str:
         """Return an arithmetic expression string for the given request."""
         ...
@@ -36,6 +38,7 @@ class FakePlanner:
     """Deterministic planner backed by a JSON fixture file keyed by exact request text."""
 
     def __init__(self, fixture_path: Path | str = DEFAULT_FAKE_PLANS_PATH) -> None:
+        self.name = "fake"
         self.fixture_path = Path(fixture_path)
         try:
             raw = self.fixture_path.read_text(encoding="utf-8")
@@ -75,6 +78,7 @@ class OllamaPlanner:
             raise PlannerError("OLLAMA_MODEL environment variable must be set.")
 
         self.model = resolved_model
+        self.name = f"ollama:{self.model}"
         self.timeout = timeout
         self._client = (
             client if client is not None else Client(host=host, timeout=timeout)
