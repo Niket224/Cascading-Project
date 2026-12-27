@@ -1,7 +1,12 @@
 {
-  "A baker makes 12 loaves and sells 5. How many are left?": "12 - 5",
-  "A box holds 6 apples. How many apples are in 4 boxes?": "6 + 4",
-  "Each notebook costs 8 dollars. How much do 3 notebooks cost?": "8 * 3 + 5",
-  "Compute the area of a square with side 7.": "__import__('os').system('echo hi')",
-  "What is 9 plus 4?": ""
+  "15 items cost ₹120 each. What is the total?": "15 * 120",
+  "8 notebooks at ₹45 and 3 pens at ₹20. Total?": "8 * 45 + 3 * 20",
+  "A ₹2500 bill has a 12% discount. Final amount?": "2500 * 0.88",
+  "Split ₹1800 equally among 6 people.": "1800 / 6",
+  "Distance covered at 40 km/h in 3 hours?": "40 + 3",
+  "Add 18% GST to ₹999.": "999 + 999 * 18 / 100",
+  "I had ₹500 and spent ₹175 and ₹90. What is left?": "500 - 175 - 90",
+  "7 boxes of 24 bulbs, 10 bulbs broke. How many are left?": "7 * 24 - 10 + 5",
+  "Average of 72, 85 and 91?": "(72 + 85 + 91) / 3",
+  "Room 204 is booked for 3 nights at ₹1500 a night. Total?": "3 * 1500"
 }
