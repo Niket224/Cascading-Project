@@ -1,0 +1,7 @@
+{
+  "A baker makes 12 loaves and sells 5. How many are left?": "12 - 5",
+  "A box holds 6 apples. How many apples are in 4 boxes?": "6 + 4",
+  "Each notebook costs 8 dollars. How much do 3 notebooks cost?": "8 * 3 + 5",
+  "Compute the area of a square with side 7.": "__import__('os').system('echo hi')",
+  "What is 9 plus 4?": ""
+}
